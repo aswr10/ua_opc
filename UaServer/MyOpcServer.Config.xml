@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ApplicationConfiguration xmlns="http://opcfoundation.org/UA/Configuration.xsd">
+	<ApplicationName>My OPC UA Server</ApplicationName>
+	<ApplicationUri>urn:localhost:UnifiedAutomation:MyOpcServer</ApplicationUri>
+	<ProductUri>urn:UnifiedAutomation:MyOpcServer</ProductUri>
+	<ServerConfiguration>
+
+		<BaseAddresses>
+
+			<BaseAddress>opc.tcp://localhost:4840/MyOpcServer</BaseAddress>
+
+		</BaseAddresses>
+
+		<SecurityPolicies>
+
+			<SecurityPolicy>
+
+				<SecurityMode>None</SecurityMode>
+
+				<SecurityPolicyUri>http://opcfoundation.org/UA/SecurityPolicy#None</SecurityPolicyUri>
+
+			</SecurityPolicy>
+
+		</SecurityPolicies>
+
+		<UserTokenPolicies>
+
+			<UserTokenPolicy>
+
+				<PolicyId>Anonymous</PolicyId>
+
+				<TokenType>Anonymous</TokenType>
+
+			</UserTokenPolicy>
+
+		</UserTokenPolicies>
+
+	</ServerConfiguration>
+
+	<NodeManagerConfiguration>
+
+		<NodeManager>
+
+			<NamespaceUri>http://yourcompany.com/MyOpcServer/</NamespaceUri>
+
+		</NodeManager>
+
+	</NodeManagerConfiguration>
+
+</ApplicationConfiguration>
